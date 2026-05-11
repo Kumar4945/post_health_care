@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TerraPulse - Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed-dim": "#bac9d3",
+                        "secondary": "#006b5f",
+                        "surface-container-lowest": "#ffffff",
+                        "error": "#ba1a1a",
+                        "inverse-primary": "#9ecaff",
+                        "on-tertiary-fixed-variant": "#3b4951",
+                        "surface-container-highest": "#e0e3e6",
+                        "surface-tint": "#0061a4",
+                        "on-surface-variant": "#404752",
+                        "primary": "#0061a4",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#f7f9fc",
+                        "surface": "#f7f9fc",
+                        "outline": "#707883",
+                        "on-secondary-fixed-variant": "#005048",
+                        "surface-dim": "#d8dadd",
+                        "surface-container-low": "#f2f4f7",
+                        "secondary-fixed-dim": "#70d8c8",
+                        "on-secondary-fixed": "#00201c",
+                        "inverse-surface": "#2d3133",
+                        "on-primary-container": "#002c4f",
+                        "on-primary-fixed-variant": "#00497d",
+                        "tertiary-container": "#85949e",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#007165",
+                        "on-surface": "#191c1e",
+                        "tertiary": "#526069",
+                        "on-tertiary-container": "#1f2d35",
+                        "surface-variant": "#e0e3e6",
+                        "secondary-container": "#8df5e4",
+                        "on-tertiary": "#ffffff",
+                        "outline-variant": "#bfc7d4",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#9ecaff",
+                        "primary-container": "#2196f3",
+                        "inverse-on-surface": "#eff1f4",
+                        "primary-fixed": "#d1e4ff",
+                        "surface-container-high": "#e6e8eb",
+                        "tertiary-fixed": "#d6e5ef",
+                        "on-primary-fixed": "#001d36",
+                        "on-background": "#191c1e",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#0f1d25",
+                        "background": "#f7f9fc",
+                        "surface-container": "#eceef1",
+                        "secondary-fixed": "#8df5e4"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "xl": "64px",
+                        "gutter": "24px",
+                        "sm": "12px",
+                        "base": "8px",
+                        "lg": "48px",
+                        "margin-desktop": "40px",
+                        "margin-mobile": "16px",
+                        "md": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Manrope"],
+                        "body-md": ["Inter"],
+                        "headline-lg-mobile": ["Manrope"],
+                        "headline-lg": ["Manrope"],
+                        "label-md": ["Inter"],
+                        "display-lg": ["Manrope"],
+                        "label-sm": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex items-center justify-center font-body-md relative overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-20" data-alt="A clean, minimal abstract healthcare-themed background. Soft gradients of light blue and white. Futuristic, clinical, and reassuring light-mode aesthetic with subtle glowing geometric shapes hinting at medical technology and vital signs monitoring. The scene is bright and airy, reducing visual stress." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlMWtyv1X6FYDbYQharBvSYeaGi1op4vVyzVmvnBlU5pINh8yJZKg7MhY2F5QBWIUKz7maKGWjJm5JGL4-7VsjqD-oo_cR3IUHRFZtQtY39vAPWgQTHG3vIEIOXQUDAPXy8odQjTrw-oCgpIv9tNfVyzX2Jyg8dcmYUpZ-QnWIK8Oq_iXO47Y83iD66jGqdnQENxCK9hqK9Xa7eeS731FK0mCZ5Z6xbFAuYT-lq-AtWtQSF6ur7qw85sd_prKEN3uCdX08v63XB-I"/>
+<div class="absolute inset-0 bg-gradient-to-br from-surface/80 to-surface-container/90 mix-blend-overlay"></div>
+</div>
+<div class="w-full max-w-md mx-margin-mobile md:mx-auto z-10">
+<div class="bg-surface/70 backdrop-blur-3xl border border-white/20 shadow-[0_8px_32px_0_rgba(0,97,164,0.08)] rounded-xl p-8 md:p-10 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary to-secondary"></div>
+<div class="text-center mb-8">
+<div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 text-primary mb-4 shadow-sm border border-primary/20">
+<span class="material-symbols-outlined text-4xl" data-icon="pulse" data-weight="fill" style="font-variation-settings: 'FILL' 1;">pulse_alert</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight mb-2">TerraPulse</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Smart AI-powered post-surgery monitoring system</p>
+</div>
+<form action="#" class="space-y-6" method="POST">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="email">Email Address</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-on-surface-variant/70" data-icon="mail">mail</span>
+</div>
+<input class="w-full pl-10 pr-4 py-3 bg-[#E3F2FD]/40 border border-white/20 rounded-lg text-on-surface font-body-md placeholder-on-surface-variant/50 focus:bg-white focus:ring-2 focus:ring-primary/50 focus:border-primary/50 transition-colors duration-200" id="email" name="email" placeholder="patient@terrapulse.health" required="" type="email"/>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="password">Password</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-on-surface-variant/70" data-icon="lock">lock</span>
+</div>
+<input class="w-full pl-10 pr-4 py-3 bg-[#E3F2FD]/40 border border-white/20 rounded-lg text-on-surface font-body-md placeholder-on-surface-variant/50 focus:bg-white focus:ring-2 focus:ring-primary/50 focus:border-primary/50 transition-colors duration-200" id="password" name="password" placeholder="••••••••" required="" type="password"/>
+</div>
+<div class="mt-2 text-right">
+<a class="font-label-sm text-label-sm text-primary hover:text-primary-fixed-variant transition-colors" href="#">Forgot password?</a>
+</div>
+</div>
+<div class="pt-2">
+<button class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-sm font-label-md text-label-md text-on-primary bg-gradient-to-b from-primary/90 to-primary hover:from-primary hover:to-primary-fixed-variant focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary transition-all duration-200" type="submit">
+                        Login
+                    </button>
+</div>
+</form>
+<div class="mt-8 relative">
+<div aria-hidden="true" class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-outline-variant/30"></div>
+</div>
+<div class="relative flex justify-center text-sm">
+<span class="px-2 bg-surface-bright/50 backdrop-blur-sm text-on-surface-variant font-label-sm text-label-sm rounded-full">New to TerraPulse?</span>
+</div>
+</div>
+<div class="mt-6">
+<a class="w-full flex justify-center py-3 px-4 border border-outline-variant/50 rounded-lg shadow-sm bg-surface-container-lowest/50 backdrop-blur-md font-label-md text-label-md text-primary hover:bg-surface-container-lowest transition-all duration-200" href="#">
+                    Sign Up for Access
+                </a>
+</div>
+<div class="mt-6 text-center">
+<p class="font-label-sm text-label-sm text-on-surface-variant/70">
+                    By logging in, you agree to our <a class="text-primary hover:underline" href="#">Privacy Policy</a> and <a class="text-primary hover:underline" href="#">Terms of Service</a>.
+                </p>
+</div>
+</div>
+</div>
+</body></html>
